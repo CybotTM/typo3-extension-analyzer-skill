@@ -90,7 +90,7 @@ Activate this skill when:
 **Implementation**:
 ```bash
 # Run the analysis script
-python3 scripts/analyze_extensions.py --org netresearch --output extensions_analysis.json
+python3 ${CLAUDE_SKILL_DIR}/scripts/analyze_extensions.py --org netresearch --output extensions_analysis.json
 ```
 
 **Script**: `scripts/analyze_extensions.py`
@@ -388,7 +388,7 @@ gh auth status
 
 **Step 2: Run Analysis Script**
 ```bash
-python3 scripts/analyze_extensions.py --org netresearch --output extensions_analysis.json
+python3 ${CLAUDE_SKILL_DIR}/scripts/analyze_extensions.py --org netresearch --output extensions_analysis.json
 ```
 
 This generates a complete JSON dataset with:
@@ -423,7 +423,7 @@ Note: Serving via HTTP avoids CORS issues with local file:// protocol.
 
 ### Filtering Different Organizations
 ```bash
-python3 scripts/analyze_extensions.py --org mycompany --output mycompany_analysis.json
+python3 ${CLAUDE_SKILL_DIR}/scripts/analyze_extensions.py --org mycompany --output mycompany_analysis.json
 ```
 
 ### Adjusting Number Formatting
